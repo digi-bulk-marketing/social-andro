@@ -1,9 +1,14 @@
 # Button Bot
 
-- Rebranding ID: 6824528d4f4f338465977a0c
-- User ID: 66f3fba40da82b67555ec652
-- App name: Button Bot
-- Product name: Button Sender
+Button Bot by Coach Automatic.
 
-App logo: https://api.digibulkmarketing.com/media/rebranding/social-andro/logo.png
-![App Logo](https://api.digibulkmarketing.com/media/rebranding/social-andro/logo.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/social-andro/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **Button Bot** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/social-andro/releases/latest) and reinstall.
